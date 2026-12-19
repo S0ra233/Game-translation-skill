@@ -1,6 +1,6 @@
 ---
 name: game-translation
-description: 提取本地游戏文本为 Scene 翻译包，由宿主 Agent 翻译、审校，经 Core 校验后写回独立副本。适用于本地游戏汉化、已有项目续译、漏提取调查与单条重翻。
+description: Local game localization skill for Codex, Claude Code, and Desktop agents. Extracts text into scene packages, validates translations via Core, and builds isolated game copies for Unity, RPG Maker, Ren'Py, Godot, WOLF, and TyranoScript. 本地游戏汉化与续译入口。
 ---
 
 # Game Translation

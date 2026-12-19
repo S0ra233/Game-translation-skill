@@ -1,6 +1,6 @@
 ---
 name: game-translation
-description: 提取本地游戏文本为 Scene 翻译包，按 Task ID 翻译、审校并经 Core 提交，再构建独立游戏副本。用于 RPG Maker、Tyrano、WOLF、Ren'Py、Godot、可识别 Unity 的汉化、漏提取调查和单条重翻；也可继续已有翻译工作项目。
+description: Extract local game text into scene-based translation packages, translate and review by Task ID, validate via Core, and build an isolated translated copy with read-back verification. Supports Unity, RPG Maker, Ren'Py, Godot, WOLF, and TyranoScript for Codex, Claude Code, and Desktop agents. 本地游戏文本提取、场景翻译、审校与独立副本写回。
 ---
 
 # 游戏翻译

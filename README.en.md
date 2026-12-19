@@ -45,6 +45,7 @@ The project follows a **deterministic Core + intelligent host Agent** model:
 
 The project can run as a standalone CLI or through its Agent Skill. A host that supports local file access and command execution—such as Claude Code, Cursor, or Windsurf—can carry out the workflow.
 
+- **Install via skills CLI**: Run `npx skills add S0ra233/Game-translation-skill` to add the skill directly in supported hosts (Codex, Claude Code, Cursor, etc.).
 - **Full Skill entry point**: [skills/game-translation/SKILL.md](skills/game-translation/SKILL.md). The repository-root `SKILL.md` is retained as a compatibility entry pointing to the full Skill.
 - **Cross-host deployment**: Copy the complete `skills/game-translation/` directory when installing the Skill in another host. Commands accept absolute paths, such as `python /path/to/source/run.py status /path/to/work`, so switching the current working directory is not required.
 
